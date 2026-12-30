@@ -10,12 +10,14 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0001-two-sum](./0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](./0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -28,6 +30,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0058-length-of-last-word](./0058-length-of-last-word) |
 | [0344-reverse-string](./0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](./0557-reverse-words-in-a-string-iii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -40,4 +43,8 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
