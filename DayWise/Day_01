@@ -1,0 +1,239 @@
+DSA Day 1 – Hashing & HashMap
+
+1. Contains Duplicate – LeetCode 217
+
+Problem: Return "true" if any element appears more than once. Otherwise, return "false".
+
+Approaches
+
+Approach 1: Brute Force
+
+- Use two nested loops.
+- Compare every pair of elements.
+- If "nums[i] == nums[j]", return "true".
+- Otherwise, return "false" after both loops finish.
+
+Time Complexity: "O(n²)"
+Space Complexity: "O(1)"
+
+Approach 2: Unordered Set (Optimal Average Case)
+
+unordered_set<int> s;
+
+for (int i = 0; i < nums.size(); i++) {
+    if (s.find(nums[i]) != s.end()) {
+        return true;
+    }
+    s.insert(nums[i]);
+}
+return false;
+
+Time Complexity: "O(n)" average
+Space Complexity: "O(n)"
+
+Important Concepts
+
+- "unordered_set" stores unique elements.
+- "insert()" adds an element.
+- "find()" checks whether an element exists.
+- "set" stores unique elements in sorted order.
+- "unordered_set" does not maintain sorted order.
+
+---
+
+2. Two Sum – LeetCode 1
+
+Problem: Find two different indices whose corresponding values add up to the target.
+
+HashMap Approach
+
+unordered_map<int, int> mp;
+
+for (int i = 0; i < nums.size(); i++) {
+    int comp = target - nums[i];
+
+    if (mp.count(comp)) {
+        return {mp[comp], i};
+    }
+
+    mp[nums[i]] = i;
+}
+
+return {};
+
+Logic
+
+1. Calculate the complement: "target - nums[i]".
+2. Check whether the complement exists in the map.
+3. If present, return both indices.
+4. Otherwise, store the current number and its index.
+
+Why insert AFTER checking?
+
+We need two different indices. Checking first prevents using the same element twice.
+
+Important Concepts
+
+- "unordered_map" stores key-value pairs.
+- Key = number.
+- Value = index.
+- "count(key)" returns "1" if present and "0" if absent.
+
+Time Complexity: "O(n)" average
+Space Complexity: "O(n)"
+
+---
+
+3. Contains Duplicate II – LeetCode 219
+
+Problem: Check whether the same element occurs at two different indices whose distance is less than or equal to "k".
+
+Approach 1: Brute Force
+
+for (int i = 0; i < nums.size(); i++) {
+    for (int j = i + 1; j < nums.size(); j++) {
+
+        if (nums[i] == nums[j] && j - i <= k) {
+            return true;
+        }
+    }
+}
+return false;
+
+Time Complexity: "O(n²)"
+Space Complexity: "O(1)"
+
+Approach 2: Unordered Map
+
+unordered_map<int, int> mp;
+
+for (int i = 0; i < nums.size(); i++) {
+
+    if (mp.find(nums[i]) != mp.end() &&
+        i - mp[nums[i]] <= k) {
+        return true;
+    }
+
+    mp[nums[i]] = i;
+}
+
+return false;
+
+Time Complexity: "O(n)" average
+Space Complexity: "O(n)"
+
+Logic
+
+1. Check whether the current number already exists in the map.
+2. If it exists, retrieve its previous index.
+3. Calculate the distance between the current and previous index.
+4. If distance is less than or equal to "k", return "true".
+5. Otherwise, update the number's index in the map.
+6. If no valid pair is found, return "false".
+
+Why update the index every time?
+
+Suppose:
+
+"nums = {1, 2, 3, 1, 1}, k = 1"
+
+- First "1" is at index "0".
+- Second "1" is at index "3".
+- Distance = "3 - 0 = 3", which is greater than "1".
+- Update the map: "mp[1] = 3".
+- Third "1" is at index "4".
+- Distance = "4 - 3 = 1".
+- Return "true".
+
+Remember: Updating the latest index helps us check the distance from the nearest previous occurrence.
+
+---
+
+4. Important C++ Concepts to Revise
+
+A. find() and end()
+
+mp.find(key) != mp.end()
+
+Means the key is present.
+
+mp.find(key) == mp.end()
+
+Means the key is absent.
+
+Why?
+
+- "find()" returns an iterator pointing to the matching element if found.
+- If not found, it returns "end()".
+- Therefore, "!= end()" means found.
+
+B. count()
+
+mp.count(key)
+
+- Returns "1" when the key exists.
+- Returns "0" when the key does not exist.
+
+C. AND operator (&&)
+
+Both conditions must be true.
+
+if (condition1 && condition2)
+
+If the first condition is false, the second condition is not evaluated.
+
+D. abs()
+
+"abs()" means absolute value. It gives the non-negative distance.
+
+Examples:
+
+- "abs(5) = 5"
+- "abs(-5) = 5"
+
+In Contains Duplicate II, because "j = i + 1" in brute force, we can simply use "j - i".
+
+---
+
+5. My Mistakes & Corrections
+
+My mistake| Correct understanding
+Used "i + j <= k"| Use "j - i <= k" because we need distance, not sum.
+Thought unordered_map cannot solve duplicate problems because keys are unique| Unique keys can still help detect repeated occurrences and store their latest indices.
+Thought unordered_set stores elements randomly| It stores elements without maintaining a particular order.
+Confused "find()" and "end()"| "find() != end()" means the key exists.
+Initially thought finding a duplicate was enough| We also need its previous index to calculate distance.
+Could have returned false when distance was greater than k| Update the latest index and continue checking.
+
+---
+
+6. Interview Revision – Questions I Should Be Able to Answer
+
+1. What is the difference between "unordered_set" and "unordered_map"?
+2. Why do we use HashMap in Two Sum?
+3. Why do we check the complement before inserting the current element?
+4. What does "find()" return?
+5. Why do we use "!= mp.end()"?
+6. What is the difference between "count()" and "find()"?
+7. Why do we store indices in Contains Duplicate II?
+8. Why do we update the latest index when distance is greater than "k"?
+9. What is the time complexity of nested loops?
+10. What is the average time complexity of unordered_map operations?
+
+---
+
+7. Key Takeaways
+
+- Hashing helps us check whether an element exists efficiently.
+- Use "unordered_set" when you only need to track unique elements.
+- Use "unordered_map" when you need to store additional information, such as an index.
+- Always understand what information the problem requires before choosing a data structure.
+- Don't memorize code. Understand why each condition and statement is needed.
+
+Today's completed problems:
+
+- [x] Contains Duplicate – 217
+- [x] Two Sum – 1
+- [x] Contains Duplicate II – 219
+
+Revision goal: Try writing all three solutions without looking at the notes, then explain the logic and complexity aloud.
