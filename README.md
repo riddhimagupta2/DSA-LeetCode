@@ -10,6 +10,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0001-two-sum](./0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
@@ -17,12 +18,14 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0001-two-sum](./0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0344-reverse-string](./0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0557-reverse-words-in-a-string-iii](./0557-reverse-words-in-a-string-iii) |
 ## String
 |  |
@@ -39,10 +42,12 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Counting
 |  |
 | ------- |
