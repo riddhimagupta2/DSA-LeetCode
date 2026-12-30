@@ -10,6 +10,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0001-two-sum](./0001-two-sum) |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1207-unique-number-of-occurrences](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
@@ -20,6 +21,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0001-two-sum](./0001-two-sum) |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1207-unique-number-of-occurrences](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
@@ -45,12 +47,14 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Counting
@@ -66,4 +70,12 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
