@@ -8,6 +8,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0001-two-sum](./0001-two-sum) |
+| [0136-single-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
@@ -79,5 +80,6 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
