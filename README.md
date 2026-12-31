@@ -26,6 +26,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -41,6 +42,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | ------- |
 | [0058-length-of-last-word](./0058-length-of-last-word) |
 | [0344-reverse-string](./0344-reverse-string) |
+| [0383-ransom-note](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0557-reverse-words-in-a-string-iii](./0557-reverse-words-in-a-string-iii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
@@ -64,6 +66,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
