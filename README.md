@@ -13,6 +13,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
@@ -24,6 +25,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
