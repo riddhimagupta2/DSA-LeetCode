@@ -55,6 +55,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
@@ -87,4 +88,8 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | ------- |
 | [0136-single-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
