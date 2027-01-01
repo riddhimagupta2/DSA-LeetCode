@@ -22,6 +22,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | ------- |
 | [0001-two-sum](./0001-two-sum) |
 | [0169-majority-element](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -41,6 +42,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 |  |
 | ------- |
 | [0058-length-of-last-word](./0058-length-of-last-word) |
+| [0205-isomorphic-strings](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](./0344-reverse-string) |
 | [0383-ransom-note](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0557-reverse-words-in-a-string-iii](./0557-reverse-words-in-a-string-iii) |
