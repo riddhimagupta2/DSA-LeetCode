@@ -30,6 +30,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0383-ransom-note](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
@@ -46,6 +47,7 @@ My DSA journey with C++ solutions, problem-solving approaches, and complexity an
 | [0344-reverse-string](./0344-reverse-string) |
 | [0383-ransom-note](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0557-reverse-words-in-a-string-iii](./0557-reverse-words-in-a-string-iii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/riddhimagupta2/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
